@@ -6,3 +6,5 @@
 |3|servo motors|help in rotation in required angle|https://www.kollmorgen.com/en-us/products/motors/servo/servo-motors|
 |4|ultrasonic sensors|detects the obstacles|https://maxbotix.com/blogs/blog/ultrasonic-sensor-on-robot|
 |5| IR sensors|line tracking motion|https://www.fierceelectronics.com/sensors/what-ir-sensor|
+
+TARUN 715
